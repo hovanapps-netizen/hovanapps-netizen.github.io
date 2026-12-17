@@ -35,7 +35,7 @@
     <p>OwnLingo is made by Hovanapps. Questions about privacy: <a href="mailto:hovanapps@gmail.com">hovanapps@gmail.com</a>.</p>
 
     <h2>In short</h2>
-    <p>OwnLingo has no account, no ads and no analytics, and Hovanapps runs no server for it. We never receive what you type. Text leaves your phone only when you use AI translation with your own OpenAI key, and then it goes straight to OpenAI.</p>
+    <p>OwnLingo has no account, no ads and no analytics. Text leaves your phone only when you use an AI feature. Without your own key it goes through the OwnLingo service, which passes it to OpenAI and does not store or log it. With your own OpenAI key it goes straight to OpenAI.</p>
 
     <h2>The keyboard</h2>
     <p>Like every keyboard, the OwnLingo keyboard receives what you type. It reads the message in the current text field only to translate it and to replace it with the translation when you ask. It does not record keystrokes and keeps no history of your messages. Translation is switched off in password fields and in fields that ask keyboards not to learn from the text.</p>
@@ -43,16 +43,27 @@
     <h2>Offline translation</h2>
     <p>Offline translation uses Google ML Kit on your phone. The language model (about 30 MB) is downloaded from Google once; after that, translating happens on the phone. Under its own terms, ML Kit may send Google limited technical information about its use, not the text you translate.</p>
 
-    <h2>AI translation with your own key (optional)</h2>
-    <p>If you add your own OpenAI API key, AI features send text directly from your phone to OpenAI (api.openai.com):</p>
+    <h2>AI features (optional)</h2>
+    <p>When you use an AI feature, this text is sent:</p>
     <ul>
-      <li>AI translation: the current message, when you press the button, or after a short pause in typing if you turn on automatic AI translation.</li>
+      <li>AI translation: the current message, when you press the button. With your own key also after a short pause in typing, if you turn on automatic AI translation.</li>
       <li>Translating copied text: the copied text, when you press the button.</li>
       <li>Explanations and answer checks while practising: the saved sentence, its translation and your answer.</li>
       <li>Saving one word: that word, to look up its meaning.</li>
       <li>Adding or editing a phrase in the app: the sentence, when you press AI translate.</li>
+      <li>Restoring diacritics in saved phrases: the saved sentences written without diacritics, when you start it.</li>
     </ul>
-    <p>OpenAI processes this text under its own <a href="https://openai.com/policies/row-privacy-policy/">privacy policy</a> and API terms; requests are sent with storage of the response turned off. You pay OpenAI for this use from your own account. Your key is encrypted with the Android Keystore and kept only on this phone. You can delete it at any time in the app's AI settings.</p>
+
+    <h2>AI without a key: the OwnLingo service</h2>
+    <p>If you turn on AI translation without a key, the app sends the text listed above to the OwnLingo service run by Hovanapps (ownlingo.ownlingo-server.workers.dev), together with the languages and options you chose and a random identifier of this installation. The service passes the text to OpenAI and returns the answer. It does not store or log the text or the answer.</p>
+    <p>To keep the daily limit, the service counts requests under scrambled (keyed hash) forms of the installation identifier and of your network (IP) address. These change every day and the counts of past days are deleted. The identifier is random, is not linked to your name or account, and is deleted with the app's data.</p>
+    <p>The service runs on Cloudflare, which handles the connection, including your IP address, under its <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>. OpenAI processes the text under its own <a href="https://openai.com/policies/row-privacy-policy/">privacy policy</a> and API terms; requests are sent with storage of the response turned off.</p>
+
+    <h2>Premium</h2>
+    <p>Premium is a subscription bought through Google Play. Google handles the payment; we never see your card or billing details. The app sends the purchase token it gets from Google Play to the OwnLingo service, which asks Google whether the subscription is valid. The service keeps only a scrambled form of the token with the date the paid time ends. You manage or cancel the subscription in Google Play.</p>
+
+    <h2>AI with your own key</h2>
+    <p>If you add your own OpenAI API key, AI features send the text directly from your phone to OpenAI (api.openai.com) and the OwnLingo service is not used. OpenAI processes this text under its own <a href="https://openai.com/policies/row-privacy-policy/">privacy policy</a> and API terms; requests are sent with storage of the response turned off. You pay OpenAI for this use from your own account. Your key is encrypted with the Android Keystore and kept only on this phone. You can delete it at any time in the app's AI settings.</p>
 
     <h2>Clipboard</h2>
     <p>The keyboard shows the last three texts you copied so you can paste them again. They are kept only in memory while the keyboard runs and are never saved. Copies marked as sensitive (for example by a password manager) are skipped.</p>
@@ -63,16 +74,17 @@
     <h2>What is stored, and where</h2>
     <ul>
       <li>The phrases you save, their translations, explanations, collections and practice progress.</li>
-      <li>Your settings (languages, keyboard look, reminder time, AI model).</li>
+      <li>Your settings (languages, keyboard look, reminder time, AI model, whether AI without a key is on).</li>
+      <li>The random identifier of this installation and, if you subscribed, the Google Play purchase token.</li>
     </ul>
-    <p>All of this stays in OwnLingo's private storage on your phone. It is not backed up to the cloud and not shared with anyone, including us. If you export a backup, the file is saved where you choose and is not encrypted.</p>
+    <p>All of this stays in OwnLingo's private storage on your phone and is not backed up to the cloud. Your phrases and settings are not shared with anyone, including us; the installation identifier and the purchase token are sent only to the OwnLingo service, as described above. If you export a backup, the file is saved where you choose and is not encrypted.</p>
 
     <h2>Notifications and widget</h2>
     <p>The optional learning reminder and the home-screen widget show only counts (for example how many phrases are ready to practise), never your sentences.</p>
 
     <h2>Your control</h2>
-    <p>You can switch to another keyboard, remove the OpenAI key or turn off reminders at any time. Clearing OwnLingo's data or uninstalling it deletes everything it stored on the phone. OwnLingo is not directed at children under 13.</p>
-    <p class="note">Last updated: 15 November 2026</p>
+    <p>You can switch to another keyboard, turn off AI translation, remove the OpenAI key or turn off reminders at any time. Clearing OwnLingo's data or uninstalling it deletes everything it stored on the phone. OwnLingo is not directed at children under 13.</p>
+    <p class="note">Last updated: 17 December 2026</p>
   </section>
 
   <section id="sk" lang="sk">
@@ -80,7 +92,7 @@
     <p>OwnLingo vytvára Hovanapps. Otázky o súkromí: <a href="mailto:hovanapps@gmail.com">hovanapps@gmail.com</a>.</p>
 
     <h2>Stručne</h2>
-    <p>OwnLingo nemá účet, reklamy ani analytiku a Hovanapps preň neprevádzkuje žiadny server. To, čo píšeš, k nám nikdy nepríde. Text opustí telefón, len keď použiješ AI preklad s vlastným kľúčom OpenAI, a vtedy ide priamo do OpenAI.</p>
+    <p>OwnLingo nemá účet, reklamy ani analytiku. Text opustí telefón, len keď použiješ niektorú AI funkciu. Bez vlastného kľúča ide cez službu OwnLingo, ktorá ho odovzdá OpenAI a neukladá ho ani nezapisuje. S vlastným kľúčom OpenAI ide priamo do OpenAI.</p>
 
     <h2>Klávesnica</h2>
     <p>Ako každá klávesnica, aj klávesnica OwnLingo dostáva to, čo píšeš. Správu v aktuálnom textovom poli číta len preto, aby ju preložila a na tvoju žiadosť nahradila prekladom. Nezaznamenáva stlačenia klávesov a nevytvára históriu správ. V poliach na heslá a v poliach, ktoré klávesniciam zakazujú učiť sa z textu, je preklad vypnutý.</p>
@@ -88,16 +100,27 @@
     <h2>Offline preklad</h2>
     <p>Offline preklad používa Google ML Kit v telefóne. Jazykový model (približne 30 MB) sa raz stiahne od Googlu, potom sa prekladá priamo v telefóne. Podľa svojich podmienok môže ML Kit posielať Googlu obmedzené technické údaje o používaní, nie text, ktorý prekladáš.</p>
 
-    <h2>AI preklad s vlastným kľúčom (voliteľné)</h2>
-    <p>Ak zadáš vlastný API kľúč OpenAI, AI funkcie posielajú text priamo z telefónu do OpenAI (api.openai.com):</p>
+    <h2>AI funkcie (voliteľné)</h2>
+    <p>Keď použiješ AI funkciu, odošle sa tento text:</p>
     <ul>
-      <li>AI preklad: aktuálnu správu, keď stlačíš tlačidlo, alebo po krátkej pauze v písaní, ak zapneš automatický AI preklad.</li>
+      <li>AI preklad: aktuálna správa, keď stlačíš tlačidlo. S vlastným kľúčom aj po krátkej pauze v písaní, ak zapneš automatický AI preklad.</li>
       <li>Preklad skopírovaného textu: skopírovaný text, keď stlačíš tlačidlo.</li>
-      <li>Vysvetlenia a kontrola odpovedí pri precvičovaní: uloženú vetu, jej preklad a tvoju odpoveď.</li>
+      <li>Vysvetlenia a kontrola odpovedí pri precvičovaní: uložená veta, jej preklad a tvoja odpoveď.</li>
       <li>Uloženie jedného slova: to slovo, aby sa zistil jeho význam.</li>
-      <li>Pridanie alebo úprava frázy v aplikácii: vetu, keď stlačíš AI preklad.</li>
+      <li>Pridanie alebo úprava frázy v aplikácii: veta, keď stlačíš AI preklad.</li>
+      <li>Doplnenie diakritiky do uložených fráz: uložené vety napísané bez diakritiky, keď ho spustíš.</li>
     </ul>
-    <p>OpenAI tento text spracúva podľa svojich <a href="https://openai.com/policies/row-privacy-policy/">zásad ochrany súkromia</a> a podmienok API; požiadavky sa posielajú s vypnutým ukladaním odpovede. Za toto použitie platíš OpenAI zo svojho účtu. Kľúč je zašifrovaný pomocou Android Keystore a uložený len v tomto telefóne. Kedykoľvek ho vymažeš v nastaveniach AI v aplikácii.</p>
+
+    <h2>AI bez kľúča: služba OwnLingo</h2>
+    <p>Ak zapneš AI preklad bez kľúča, aplikácia posiela text uvedený vyššie službe OwnLingo, ktorú prevádzkuje Hovanapps (ownlingo.ownlingo-server.workers.dev), spolu s jazykmi a voľbami, ktoré si vybral, a s náhodným identifikátorom tejto inštalácie. Služba text odovzdá OpenAI a vráti odpoveď. Text ani odpoveď neukladá a nezapisuje.</p>
+    <p>Aby služba dodržala denný limit, počíta požiadavky pod zakódovanou podobou (hash s tajným kľúčom) identifikátora inštalácie a tvojej sieťovej (IP) adresy. Tie sa každý deň menia a počty z minulých dní sa mažú. Identifikátor je náhodný, nie je spojený s tvojím menom ani účtom a zmaže sa spolu s dátami aplikácie.</p>
+    <p>Služba beží na Cloudflare, ktorý sprostredkúva spojenie vrátane tvojej IP adresy podľa svojich <a href="https://www.cloudflare.com/privacypolicy/">zásad ochrany súkromia</a>. OpenAI text spracúva podľa svojich <a href="https://openai.com/policies/row-privacy-policy/">zásad ochrany súkromia</a> a podmienok API; požiadavky sa posielajú s vypnutým ukladaním odpovede.</p>
+
+    <h2>Premium</h2>
+    <p>Premium je predplatné kupované cez Google Play. Platbu vybavuje Google; údaje o karte ani fakturačné údaje nikdy nevidíme. Aplikácia pošle nákupný token, ktorý dostane od Google Play, službe OwnLingo a tá sa Googlu opýta, či je predplatné platné. Služba si ponecháva len zakódovanú podobu tokenu s dátumom, keď sa zaplatené obdobie končí. Predplatné spravuješ alebo zrušíš v Google Play.</p>
+
+    <h2>AI s vlastným kľúčom</h2>
+    <p>Ak zadáš vlastný API kľúč OpenAI, AI funkcie posielajú text priamo z telefónu do OpenAI (api.openai.com) a služba OwnLingo sa nepoužíva. OpenAI tento text spracúva podľa svojich <a href="https://openai.com/policies/row-privacy-policy/">zásad ochrany súkromia</a> a podmienok API; požiadavky sa posielajú s vypnutým ukladaním odpovede. Za toto použitie platíš OpenAI zo svojho účtu. Kľúč je zašifrovaný pomocou Android Keystore a uložený len v tomto telefóne. Kedykoľvek ho vymažeš v nastaveniach AI v aplikácii.</p>
 
     <h2>Schránka</h2>
     <p>Klávesnica zobrazuje posledné tri skopírované texty, aby si ich mohol znova vložiť. Drží ich len v pamäti, kým beží, a nikdy ich neukladá. Kópie označené ako citlivé (napríklad zo správcu hesiel) vynecháva.</p>
@@ -108,16 +131,17 @@
     <h2>Čo sa ukladá a kde</h2>
     <ul>
       <li>Frázy, ktoré si uložíš, ich preklady, vysvetlenia, kolekcie a pokrok v precvičovaní.</li>
-      <li>Tvoje nastavenia (jazyky, vzhľad klávesnice, čas pripomienky, AI model).</li>
+      <li>Tvoje nastavenia (jazyky, vzhľad klávesnice, čas pripomienky, AI model, či je zapnutý AI preklad bez kľúča).</li>
+      <li>Náhodný identifikátor tejto inštalácie a, ak máš predplatné, nákupný token z Google Play.</li>
     </ul>
-    <p>Všetko zostáva v súkromnom úložisku OwnLingo v tvojom telefóne. Nezálohuje sa do cloudu a s nikým sa nezdieľa, ani s nami. Ak vyexportuješ zálohu, súbor sa uloží tam, kam si vyberieš, a nie je šifrovaný.</p>
+    <p>Všetko zostáva v súkromnom úložisku OwnLingo v tvojom telefóne a nezálohuje sa do cloudu. Tvoje frázy a nastavenia sa s nikým nezdieľajú, ani s nami; identifikátor inštalácie a nákupný token sa posielajú len službe OwnLingo, ako je opísané vyššie. Ak vyexportuješ zálohu, súbor sa uloží tam, kam si vyberieš, a nie je šifrovaný.</p>
 
     <h2>Upozornenia a widget</h2>
     <p>Voliteľná pripomienka učenia a widget na ploche zobrazujú len počty (napríklad koľko fráz je pripravených na precvičenie), nikdy tvoje vety.</p>
 
     <h2>Máš to pod kontrolou</h2>
-    <p>Kedykoľvek môžeš prepnúť na inú klávesnicu, vymazať kľúč OpenAI alebo vypnúť pripomienky. Vymazaním dát OwnLingo alebo jeho odinštalovaním sa zmaže všetko, čo uložil v telefóne. OwnLingo nie je určený deťom mladším ako 13 rokov.</p>
-    <p class="note">Posledná úprava: 15. novembra 2026</p>
+    <p>Kedykoľvek môžeš prepnúť na inú klávesnicu, vypnúť AI preklad, vymazať kľúč OpenAI alebo vypnúť pripomienky. Vymazaním dát OwnLingo alebo jeho odinštalovaním sa zmaže všetko, čo uložil v telefóne. OwnLingo nie je určený deťom mladším ako 13 rokov.</p>
+    <p class="note">Posledná úprava: 17. decembra 2026</p>
   </section>
 
   <section id="cs" lang="cs">
@@ -125,7 +149,7 @@
     <p>OwnLingo vytváří Hovanapps. Dotazy k soukromí: <a href="mailto:hovanapps@gmail.com">hovanapps@gmail.com</a>.</p>
 
     <h2>Stručně</h2>
-    <p>OwnLingo nemá účet, reklamy ani analytiku a Hovanapps pro něj neprovozuje žádný server. To, co píšeš, k nám nikdy nepřijde. Text opustí telefon, jen když použiješ AI překlad s vlastním klíčem OpenAI, a tehdy jde přímo do OpenAI.</p>
+    <p>OwnLingo nemá účet, reklamy ani analytiku. Text opustí telefon, jen když použiješ některou AI funkci. Bez vlastního klíče jde přes službu OwnLingo, která ho předá OpenAI a neukládá ho ani nezapisuje. S vlastním klíčem OpenAI jde přímo do OpenAI.</p>
 
     <h2>Klávesnice</h2>
     <p>Jako každá klávesnice i klávesnice OwnLingo dostává to, co píšeš. Zprávu v aktuálním textovém poli čte jen proto, aby ji přeložila a na tvou žádost nahradila překladem. Nezaznamenává stisky kláves a nevytváří historii zpráv. V polích pro hesla a v polích, která klávesnicím zakazují učit se z textu, je překlad vypnutý.</p>
@@ -133,16 +157,27 @@
     <h2>Offline překlad</h2>
     <p>Offline překlad používá Google ML Kit v telefonu. Jazykový model (přibližně 30 MB) se jednou stáhne od Googlu, potom se překládá přímo v telefonu. Podle svých podmínek může ML Kit posílat Googlu omezené technické údaje o používání, ne text, který překládáš.</p>
 
-    <h2>AI překlad s vlastním klíčem (volitelné)</h2>
-    <p>Pokud zadáš vlastní API klíč OpenAI, AI funkce posílají text přímo z telefonu do OpenAI (api.openai.com):</p>
+    <h2>AI funkce (volitelné)</h2>
+    <p>Když použiješ AI funkci, odešle se tento text:</p>
     <ul>
-      <li>AI překlad: aktuální zprávu, když stiskneš tlačítko, nebo po krátké pauze v psaní, pokud zapneš automatický AI překlad.</li>
+      <li>AI překlad: aktuální zpráva, když stiskneš tlačítko. S vlastním klíčem i po krátké pauze v psaní, pokud zapneš automatický AI překlad.</li>
       <li>Překlad zkopírovaného textu: zkopírovaný text, když stiskneš tlačítko.</li>
-      <li>Vysvětlení a kontrola odpovědí při procvičování: uloženou větu, její překlad a tvou odpověď.</li>
+      <li>Vysvětlení a kontrola odpovědí při procvičování: uložená věta, její překlad a tvoje odpověď.</li>
       <li>Uložení jednoho slova: to slovo, aby se zjistil jeho význam.</li>
-      <li>Přidání nebo úprava fráze v aplikaci: větu, když stiskneš AI překlad.</li>
+      <li>Přidání nebo úprava fráze v aplikaci: věta, když stiskneš AI překlad.</li>
+      <li>Doplnění diakritiky do uložených frází: uložené věty napsané bez diakritiky, když ho spustíš.</li>
     </ul>
-    <p>OpenAI tento text zpracovává podle svých <a href="https://openai.com/policies/row-privacy-policy/">zásad ochrany soukromí</a> a podmínek API; požadavky se posílají s vypnutým ukládáním odpovědi. Za toto použití platíš OpenAI ze svého účtu. Klíč je zašifrovaný pomocí Android Keystore a uložený jen v tomto telefonu. Kdykoli ho smažeš v nastavení AI v aplikaci.</p>
+
+    <h2>AI bez klíče: služba OwnLingo</h2>
+    <p>Pokud zapneš AI překlad bez klíče, aplikace posílá text uvedený výše službě OwnLingo, kterou provozuje Hovanapps (ownlingo.ownlingo-server.workers.dev), spolu s jazyky a volbami, které sis vybral, a s náhodným identifikátorem této instalace. Služba text předá OpenAI a vrátí odpověď. Text ani odpověď neukládá a nezapisuje.</p>
+    <p>Aby služba dodržela denní limit, počítá požadavky pod zakódovanou podobou (hash s tajným klíčem) identifikátoru instalace a tvé síťové (IP) adresy. Ty se každý den mění a počty z minulých dnů se mažou. Identifikátor je náhodný, není spojený s tvým jménem ani účtem a smaže se spolu s daty aplikace.</p>
+    <p>Služba běží na Cloudflare, který zprostředkovává spojení včetně tvé IP adresy podle svých <a href="https://www.cloudflare.com/privacypolicy/">zásad ochrany soukromí</a>. OpenAI text zpracovává podle svých <a href="https://openai.com/policies/row-privacy-policy/">zásad ochrany soukromí</a> a podmínek API; požadavky se posílají s vypnutým ukládáním odpovědi.</p>
+
+    <h2>Premium</h2>
+    <p>Premium je předplatné kupované přes Google Play. Platbu vyřizuje Google; údaje o kartě ani fakturační údaje nikdy nevidíme. Aplikace pošle nákupní token, který dostane od Google Play, službě OwnLingo a ta se Googlu zeptá, zda je předplatné platné. Služba si ponechává jen zakódovanou podobu tokenu s datem, kdy zaplacené období končí. Předplatné spravuješ nebo zrušíš v Google Play.</p>
+
+    <h2>AI s vlastním klíčem</h2>
+    <p>Pokud zadáš vlastní API klíč OpenAI, AI funkce posílají text přímo z telefonu do OpenAI (api.openai.com) a služba OwnLingo se nepoužívá. OpenAI tento text zpracovává podle svých <a href="https://openai.com/policies/row-privacy-policy/">zásad ochrany soukromí</a> a podmínek API; požadavky se posílají s vypnutým ukládáním odpovědi. Za toto použití platíš OpenAI ze svého účtu. Klíč je zašifrovaný pomocí Android Keystore a uložený jen v tomto telefonu. Kdykoli ho smažeš v nastavení AI v aplikaci.</p>
 
     <h2>Schránka</h2>
     <p>Klávesnice zobrazuje poslední tři zkopírované texty, abys je mohl znovu vložit. Drží je jen v paměti, dokud běží, a nikdy je neukládá. Kopie označené jako citlivé (například ze správce hesel) vynechává.</p>
@@ -153,16 +188,17 @@
     <h2>Co se ukládá a kde</h2>
     <ul>
       <li>Fráze, které si uložíš, jejich překlady, vysvětlení, kolekce a pokrok v procvičování.</li>
-      <li>Tvoje nastavení (jazyky, vzhled klávesnice, čas připomínky, AI model).</li>
+      <li>Tvoje nastavení (jazyky, vzhled klávesnice, čas připomínky, AI model, zda je zapnutý AI překlad bez klíče).</li>
+      <li>Náhodný identifikátor této instalace a, pokud máš předplatné, nákupní token z Google Play.</li>
     </ul>
-    <p>Vše zůstává v soukromém úložišti OwnLingo v tvém telefonu. Nezálohuje se do cloudu a s nikým se nesdílí, ani s námi. Pokud vyexportuješ zálohu, soubor se uloží tam, kam si vybereš, a není šifrovaný.</p>
+    <p>Vše zůstává v soukromém úložišti OwnLingo v tvém telefonu a nezálohuje se do cloudu. Tvoje fráze a nastavení se s nikým nesdílí, ani s námi; identifikátor instalace a nákupní token se posílají jen službě OwnLingo, jak je popsáno výše. Pokud vyexportuješ zálohu, soubor se uloží tam, kam si vybereš, a není šifrovaný.</p>
 
     <h2>Oznámení a widget</h2>
     <p>Volitelná připomínka učení a widget na ploše zobrazují jen počty (například kolik frází je připravených k procvičení), nikdy tvé věty.</p>
 
     <h2>Máš to pod kontrolou</h2>
-    <p>Kdykoli můžeš přepnout na jinou klávesnici, smazat klíč OpenAI nebo vypnout připomínky. Smazáním dat OwnLingo nebo jeho odinstalováním se smaže vše, co uložil v telefonu. OwnLingo není určen dětem mladším 13 let.</p>
-    <p class="note">Poslední úprava: 15. listopadu 2026</p>
+    <p>Kdykoli můžeš přepnout na jinou klávesnici, vypnout AI překlad, smazat klíč OpenAI nebo vypnout připomínky. Smazáním dat OwnLingo nebo jeho odinstalováním se smaže vše, co uložil v telefonu. OwnLingo není určen dětem mladším 13 let.</p>
+    <p class="note">Poslední úprava: 17. prosince 2026</p>
   </section>
 </main>
 </body>
